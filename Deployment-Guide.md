@@ -19,6 +19,13 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 ![Required Columns](https://github.com/akporzondek/adoption_app/raw/main/images/required_columns.PNG)
 
-
+4. Populate list with content schedule from MS Retail store
+* Option 1 – Manual - Review the information provided by store and enter into the list
+* Option 2 – Power Automate - (Coming Soon)
+## Step 3: Create Feedback Form with MS Forms
+1. If desired, create your end user feedback for with [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) helps get feedback effortlessly with surveys, polls, and quizzes. The form can then be published within the App as its own tab.
+## Step 4: Import and customize the Teams App
+1. Launch App Studio from within Teams
+![App Studio](https://github.com/akporzondek/adoption_app/raw/main/images/app_studio.PNG)
 
 
