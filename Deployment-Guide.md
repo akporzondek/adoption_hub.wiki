@@ -17,7 +17,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 2. If leveraging Learning Pathways, create the List in the that existing site. Otherwise, create the List within an existing site that all of your users have permissions to. 
 3. Required Columns
 
-![Required Columns](https://github.com/akporzondek/adoption_app/raw/main/images/required_columns.JPG)
+![Required Columns](https://github.com/akporzondek/adoption_app/raw/main/images/required_columns.png)
 
 
 
