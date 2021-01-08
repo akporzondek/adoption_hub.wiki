@@ -17,6 +17,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 1. This [SharePoint Online List](https://support.microsoft.com/en-us/office/create-a-list-0d397414-d95f-41eb-addd-5e6eff41b083#:~:text=Create%20a%20list.%201%20From%20the%20Lists%20app,list%20based%20on%20an%20Excel%20spreadsheet.%20More%20items) used to publish the Instructor Led Training Sessions provided by the Microsoft Training Team, complete with course information (Title, Date, Time) and registration links. 
 2. If leveraging Learning Pathways, create the List in the that existing site. Otherwise, create the List within an existing site that all of your users have permissions to. 
 3. Required Columns
+![Required Columns](https://github.com/akporzondek/adoption_app/raw/main/images/Table%20Pic.JPG)
 
 
 
