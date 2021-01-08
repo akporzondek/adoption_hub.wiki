@@ -26,6 +26,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 1. If desired, create your end user feedback for with [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) helps get feedback effortlessly with surveys, polls, and quizzes. The form can then be published within the App as its own tab.
 ## Step 4: Import and customize the Teams App
 1. Launch App Studio from within Teams
+
 ![App Studio](https://github.com/akporzondek/adoption_app/raw/main/images/app_studio.PNG)
 
 
