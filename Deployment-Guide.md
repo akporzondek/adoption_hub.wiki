@@ -29,6 +29,6 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 ![App Studio](https://github.com/akporzondek/adoption_app/raw/main/images/app_studio.PNG)
 
-![Image](/images/image.PNG)
+[[/images/image.PNG|Image]]
 
 
