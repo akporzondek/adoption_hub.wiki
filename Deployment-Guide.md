@@ -31,7 +31,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 2. In **App Studio**, click the **Manifest Editor** tab and select **Import an existing app**
 
-[[/images/app_studio_manifest.PNG|Manifest Editor]]
+[[/images/app_studio_import.PNG|Import]]
 
 3. Select **AdoptionApp** ([version])**.zip** from where you saved the provided file
  
