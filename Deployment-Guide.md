@@ -29,6 +29,4 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 [[/images/app_studio.PNG|App Studio]]
 
-[[/images/image.PNG|Image]]
-
 
