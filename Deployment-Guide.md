@@ -29,6 +29,6 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 [[/images/app_studio.PNG|App Studio]]
 
-2.In App Studio, click the Manifest Editor tab and select Import an existing app
+2. In App Studio, click the Manifest Editor tab and select Import an existing app
 
 [[/images/app_studio_manifest_1.PNG|Manifest Editor]]
