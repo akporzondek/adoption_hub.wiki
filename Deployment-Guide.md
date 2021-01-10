@@ -27,7 +27,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 ## Step 4: Import and customize the Teams App
 1. Launch App Studio from within Teams
 
-![App Studio](https://github.com/akporzondek/adoption_app/raw/main/images/app_studio.PNG)
+[[/images/app_studio.PNG|App Studio]]
 
 [[/images/image.PNG|Image]]
 
