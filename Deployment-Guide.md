@@ -20,8 +20,8 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 [[/images/required_columns.PNG|Required columns]]
 
 4. Populate list with content schedule from MS Retail store
-* Option 1 – Manual - Review the information provided by store and enter into the list
-* Option 2 – Power Automate - (Coming Soon)
+   * Option 1 – Manual - Review the information provided by store and enter into the list
+   * Option 2 – Power Automate - (Coming Soon)
 ## Step 3: Create Feedback Form with MS Forms
 1. If desired, create your end user feedback for with [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) helps get feedback effortlessly with surveys, polls, and quizzes. The form can then be published within the App as its own tab.
 ## Step 4: Import and customize the Teams App
@@ -38,3 +38,64 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 4. Under **Details**, navigate to **App Details**
 
 [[/images/app_studio_get_details.PNG|Get details]]
+
+   * **Short name** - Rename (Suggestion [OrgName]Ready, i.e. ContosoReady)
+   * **Full name** - Rename to match short name
+   * **App ID** - Click **Generate**
+   * **Package Name** - Same as Full Name
+   * **Version** - Reset to 1.0.0
+   * **Short description** - Feel free to use what is there or modify
+   * **Full description** - Feel free to use what is there or modify (Note, cannot contain same text from Short description)
+   * **Developer/Company Name** - Replace with Organization Name
+   * **Website** - replace with Organization home page
+   * **MPN ID** – Not applicable, leave blank
+   * **Privacy statement** - Insert org url (must include /privacy at the end)
+   * **Terms of use** - Insert org url (must include /termsofuse at the end)
+   * **Branding section** - Feel free to use what's there or modify (size requirements are firm)
+   * **Loading Indicator** - leave unchecked
+   * **Fullscreen mode** - leave unchecked
+
+5. Under **Capabilities**, navigate to **Tabs**
+
+[[/images/app_studio_tabs.PNG|Tabs]]
+
+   * Notes before moving on
+     * Determine the order of your tabs (Left to right)
+     * Then enter in reverse order (right to left)
+     * Each personal tab requires two links
+       * Content URL - https://[domainUrl]/_layouts/15/teamslogon.aspx?SPFX=true&dest=[pageUrl]
+         * Update the URL based on your own tenant details. Example URL would be https://contoso.sharepoint.com/_layouts/15/teamslogon.aspx?SPFX=true&dest=/sites/theperspective/SitePages/Home.aspx
+           * Reference - [Embedding modern SharePoint pages in Microsoft Teams as personal apps (preview)](https://docs.microsoft.com/en-us/sharepoint/dev/features/embed-pages-to-teams)
+       * Web URL - Direct URL from site
+     * Each personal tab requires a unique Entity ID
+
+  * Review/edit the following tabs in the section **Add a personal tab**
+    * Tab name: **Feedback Form**
+      * Entity ID - Rename to suit your needs
+      * Content Url – Use same url from MS Forms to share
+      * Web Url - Use same url from MS Forms to share 
+    * Tab name: **MS Teams How-To**
+      * Entity ID - Rename to suit your needs
+      * Content Url - Leave as is
+      * Web Url - Leave as is
+    * Tab name: **MS Learning Pathways**
+      * Entity ID - Rename to suit your needs 
+      * Content URL - Use your Trainings List Link - modified (see syntax guidance )
+      * Web URL - Use your Trainings List Link - cut and pasted
+    * Tab name: **Instructor-led Training**
+      * Entity ID - Rename to suit your needs 
+      * Content URL - Use your Trainings List Link - modified (see syntax guidance above)
+      * Web URL - Use your Trainings List Link - cut and pasted
+    * Tab name: **Technology Home**
+      * Entity ID - Rename to suit your needs 
+      * Content URL - Use your IT Intranet Link - modified (see syntax guidance above)
+      * Web URL - Use your IT intranet Link - cut and pasted
+
+6. Within the **Finish **section, click **Domains and permissions**
+   * **Valid Domains** section - this section will automatically pull all domains necessary from tabs
+     * Review Domains from your Tabs
+     * Remove any domains that were specific to the demo tenant it was created on. May be contained in the “Additional valid domains” section. 
+   * **AAD App ID** section - In the next step, we will generate the **Azure App ID** required here
+
+[[/images/app_studio_domains.PNG|Domains]]
+
