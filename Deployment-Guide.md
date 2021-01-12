@@ -115,3 +115,29 @@ Register one Azure AD applications in your tenant's directory: for the app authe
 9. Verify that the **"Supported account types"** is set to Multiple organizations.
 
 [[/images/azure_portal_clientid.PNG|Application Client ID]]
+
+## Step 6: Update App Studio with the AAD App ID 
+Return to the **App Studio** app within Teams to paste the copied AAD App ID 
+1. Within the **Finish** section, click **Domains and permissions**
+2. Under **AAD App ID** field, paste or type in captured Application (client) ID from the Azure portal (App registrations)
+3. Under **Single-Sign-On**
+   * Type in the URL for your tenant's SharePoint Online root site, replacing current demo tenant info
+ 
+## Step 7: Publish the App to your tenant’s App Catalog 
+Publishing of the App occurs within the **App Studio** app.
+1. From within the **App Studio** app, navigate to the **Step 3 - Finish** area and click **Test and Distribute**
+2. Check for any errors within the App. If there are any errors, they will appear under the **Description **area to the far right. Most errors can be addressed by revisiting completed fields and ensuring they have been populated according to the instructions and required syntax for the specific field.  
+The following options appear within **Test and Distribute**
+   * **Install** – Use this to test locally on your client/computer only
+   * **Download** – Use this to download the App as a zip file for sharing or manual distribution and submission
+   * **Publish** – Use this button to publish the App (or App updates) directly to your organizations App Catalog (easiest and most streamlined path).
+
+[[/images/app_studio_test.PNG|Test and Distribute]]
+
+3. Click the **Publish** button. After a brief period, the following option below will appear. Click **Publish to <your tenant> app catalog**
+
+[[/images/app_studio_publish.PNG|Publish]]
+
+4. Click the **Submit** button
+
+[[/images/app_studio_pubappcatalog.PNG|App Catalog]]
