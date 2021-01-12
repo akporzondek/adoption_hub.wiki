@@ -103,7 +103,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 Register one Azure AD applications in your tenant's directory: for the app authentication.
 1. Log in to the [Azure portal](https://portal.azure.com) from your subscription, and select **Azure Active Directory**
 2. Go to the **App registrations** blade
-3. Click on **New registration**, and create an Azure AD application
+3. Click on **New registration**, and create an Azure AD application and name it the name of your App
 
 [[/images/azure_portal_newreg.PNG|New registration]]
 
