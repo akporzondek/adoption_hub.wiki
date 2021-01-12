@@ -136,8 +136,8 @@ The following options appear within **Test and Distribute**
 
 3. Click the **Publish** button. After a brief period, the following option below will appear. Click **Publish to <your tenant> app catalog**
 
-[[/images/app_studio_publish.PNG|Publish]]
+[[/images/app_studio_pub.PNG|Publish]]
 
 4. Click the **Submit** button
 
-[[/images/app_studio_pubappcatalog.PNG|App Catalog]]
+[[/images/app_studio_appcatalog.PNG|App Catalog]]
