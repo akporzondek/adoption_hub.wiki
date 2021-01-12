@@ -99,3 +99,19 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 [[/images/app_studio_domains.PNG|Domains]]
 
+## Step 5: Register Azure AD App application
+Register one Azure AD applications in your tenant's directory: for the app authentication.
+1. Log in to the [Azure portal](https://portal.azure.com) from your subscription, and select **Azure Active Directory**
+2. Go to the **App registrations** blade
+3. Click on **New registration**, and create an Azure AD application
+
+[[/images/azure_portal_newreg.PNG|New registration]]
+
+4. **Name**: The name of your Teams app
+5. **Supported account types**: Select "Accounts in any organizational directory"
+6. Leave the **Redirect URL** field blank.
+7. Click on the **Register** button
+8. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. 
+9. Verify that the **"Supported account types"** is set to Multiple organizations.
+
+[[/images/azure_portal_clientid.PNG|Application Client ID]]
