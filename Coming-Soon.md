@@ -1,1 +1,1 @@
-New capabilities coming soon
+* Conversational Bot via Power Virtual Agents in Teams 
