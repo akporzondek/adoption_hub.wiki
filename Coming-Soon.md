@@ -1,1 +1,0 @@
-* Conversational Bot via Power Virtual Agents in Teams 
