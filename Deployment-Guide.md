@@ -8,7 +8,7 @@ To begin, you will need:
 * Access to [App Studio](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview), a Microsoft App for creating Teams Apps within Teams
 * AdoptionApp.zip
 ## Step 1: Deploy M365 Learning Pathways (Optional)
-1. [Microsoft 365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions) is a customizable, on-demand learning solution designed to increase usage and adoption of Microsoft 365 services in your organization. It makes an excellent addition to the **AdoptionApp** given the broad range of learning topics it covers. 
+1. [Microsoft 365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions) is a customizable, on-demand learning solution designed to increase usage and adoption of Microsoft 365 services in your organization. It makes an excellent addition to the **Adoption App** given the broad range of learning topics it covers. 
 2. Ensure set up completed within your tenant, or 
 3. Provision M365 Learning Pathways into your tenant using one of the [available setup options](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions)
 ## Step 2: Create SharePoint Online List for publishing of the Customer Success Training sessions
