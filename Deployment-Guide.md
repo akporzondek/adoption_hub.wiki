@@ -202,3 +202,10 @@ The following options appear within **Test and Distribute**.
    * Note: If you **do not** see the tenant as a location for the upload, make sure that you are logged in with an account which is both licensed for Teams and has Teams Administrator permissions.
 
 [[/images/gcc_manage_apps.PNG|Manage apps]]
+
+2. Now that the app is uploaded to the tenant, we need to go to the Teams Administration area to grant permissions to the app.
+
+   Browse to: [https://admin.teams.microsoft.com](https://admin.teams.microsoft.com)
+
+3. Navigate to the **Teams Apps** menu on the left and click **Permission policies**
+4. Click Global **(Org-wide default)** or the policy that applies to your users
