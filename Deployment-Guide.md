@@ -221,3 +221,7 @@ The following options appear within **Test and Distribute**.
 8. Click **Global (Org-wide default)** or the policy that applies to your users
 
 [[/images/gcc_app_setup_policies.PNG|App setup policies]]
+
+9. Within the **Pinned apps** section, click **Add apps**, select the **Adoption App** and move it your desired location on the Teams app navigation bar.
+10. Click **Save**
+
