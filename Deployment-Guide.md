@@ -158,9 +158,9 @@ The following options appear within **Test and Distribute**.
 [[/images/gcc_app_studio.PNG|Test and Distribute]]
 
 3. Click the **Download** button. This will download a zip file to your default download location.
-4. Proceed to **Step 8b**
+4. Proceed to **Step 8b**.
 
-## Step 8: Manage and pin the App to your Team’s environment (See 8b for Government Community Cloud (GCC) tenants)
+## Step 8: Manage and pin the App to your Team’s environment (See 8b for Government Community Cloud (GCC) tenants).
 
 ### 8a (For Commercial tenants) Management and distribution of the created Teams App is managed within the **Teams Admin Center** 
 1. Browse to [https://admin.teams.microsoft.com](https://admin.teams.microsoft.com)
