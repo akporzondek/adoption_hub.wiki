@@ -153,7 +153,7 @@ The following options appear within **Test and Distribute**.
 * **Download** – Use this to download the App as a zip file for sharing or manual distribution and submission, which is used for GCC tenants.
 * **Publish** – This button is unused for GCC tenants.
 
-[[/images/app_studio_gcc_testanddistribute.PNG|Test and Distribute]]
+[[/images/gcc_app_studio.PNG|Test and Distribute]]
 
 ## Step 8: Manage and pin the App to your Team’s environment
 Management and distribution of the created Teams App is managed within the **Teams Admin Center** 
