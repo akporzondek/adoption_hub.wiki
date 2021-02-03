@@ -188,10 +188,11 @@ The following options appear within **Test and Distribute**.
 
 12. Within the **Pinned apps** section, click **Add apps**, select the **Adoption App** and move it your desired location on the Teams app navigation bar. 
 13. Click **Save**
+14. You are done!
 
 [[/images/teamsadmin_pinorder.PNG|Pinned apps]]
 
-14. **Notes**
+15. **Notes**
     * You may need to wait a couple of days for the changes made to propagate through the Office 365 and Teams service. 
     * If you try to use the App immediately, some tabs of the app will not work as expected via the web client and/or desktop client
 
