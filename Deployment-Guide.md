@@ -211,3 +211,5 @@ The following options appear within **Test and Distribute**.
 4. Click Global **(Org-wide default)** or the policy that applies to your users
 
 [[/images/gcc_app_permissions.PNG|App permission policies]]
+
+5. Modify the **Custom apps** policy setting per your desired configuration. Reference [Manage app permission policies in Microsoft Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-app-permission-policies#:~:text=Create%20a%20custom%20app%20permission%20policy%201%20In,apps%20and%20allow%20all%20others%20More%20items) for additional guidance.
