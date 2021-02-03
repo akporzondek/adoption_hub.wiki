@@ -230,4 +230,4 @@ The following options appear within **Test and Distribute**.
 
 11. **Notes**
     * You may need to wait a couple of days for the changes made to propagate through the Office 365 and Teams service.
-    * If you try to use the App immediately, some tabs of the app will not work as expected via the web client and/or desktop client
+    * If you try to use the app immediately, some tabs of the app will not work as expected via the web client and/or desktop client
