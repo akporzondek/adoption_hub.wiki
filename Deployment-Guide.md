@@ -209,3 +209,5 @@ The following options appear within **Test and Distribute**.
 
 3. Navigate to the **Teams Apps** menu on the left and click **Permission policies**
 4. Click Global **(Org-wide default)** or the policy that applies to your users
+
+[[/images/gcc_app_permissions.PNG|App permission policies]]
