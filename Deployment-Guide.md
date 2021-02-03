@@ -200,3 +200,5 @@ The following options appear within **Test and Distribute**.
 1. In the Teams client, go into the **Apps** section, located at the bottom of the left rail. Select **Upload a custom app**. You will be presented with a menu selection of uploading for the tenant or for yourself. Choose the tenant location.
 
    * Note: If you **do not** see the tenant as a location for the upload, make sure that you are logged in with an account which is both licensed for Teams and has Teams Administrator permissions.
+
+[[/images/gcc_manage_apps.PNG|Manage apps]]
