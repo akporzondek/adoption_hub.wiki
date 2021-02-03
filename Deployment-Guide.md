@@ -123,10 +123,11 @@ Return to the **App Studio** app within Teams to paste the copied AAD App ID
 3. Under **Single-Sign-On**
    * Type in the URL for your tenant's SharePoint Online root site, replacing current demo tenant info
  
-## Step 7: Publish the App to your tenant’s App Catalog 
-Publishing of the App occurs within the **App Studio** app.
+## Step 7: Publish the App to your tenant’s App Catalog (See 7b for Government Community Cloud (GCC) tenants)
+
+### 7a (Commercial tenants) - Publishing of the App occurs within the **App Studio** app.
 1. From within the **App Studio** app, navigate to the **Step 3 - Finish** area and click **Test and Distribute**
-2. Check for any errors within the App. If there are any errors, they will appear under the **Description **area to the far right. Most errors can be addressed by revisiting completed fields and ensuring they have been populated according to the instructions and required syntax for the specific field.  
+2. Check for any errors within the App. If there are any errors, they will appear under the **Description** area to the far right. Most errors can be addressed by revisiting completed fields and ensuring they have been populated according to the instructions and required syntax for the specific field.  
 The following options appear within **Test and Distribute**
    * **Install** – Use this to test locally on your client/computer only
    * **Download** – Use this to download the App as a zip file for sharing or manual distribution and submission
@@ -141,6 +142,16 @@ The following options appear within **Test and Distribute**
 4. Click the **Submit** button
 
 [[/images/app_studio_appcatalog.PNG|App Catalog]]
+
+### 7b (Government Community Cloud (GCC) tenants) - Publishing of the App occurs within the **App Studio** app for testing but gets uploaded to the tenant app catalog via the **Teams client** (web or desktop).
+
+1. From within the **App Studio** app, navigate to the **Step 3 - Finish** area and click **Test and Distribute**.
+2. Check for any errors within the App. If there are any errors, they will appear under the **Description** area to the far right. Most errors can be addressed by revisiting completed fields and ensuring they have been populated according to the instructions and required syntax for the specific field.
+The following options appear within **Test and Distribute**.
+
+* **Install** – Use this to test locally on your client/computer only.
+* **Download** – Use this to download the App as a zip file for sharing or manual distribution and submission, which is used for GCC tenants.
+* **Publish** – This button is unused for GCC tenants.
 
 ## Step 8: Manage and pin the App to your Team’s environment
 Management and distribution of the created Teams App is managed within the **Teams Admin Center** 
