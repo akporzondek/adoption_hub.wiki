@@ -258,6 +258,8 @@ One of the most exciting features of a Teams custom App created within the App S
 [[/images/bot_app_studio_bots_config.PNG|Bot config]]
 
 7. Before publishing your changes to the App, navigate to the **App details** section within the App Studio and modify your app **Version** to a new revision level. 
-8. Now we just need to re-publish your App to the **App Catalog**, to do that go back to **Step 7** and follow those steps again.
 
 [[/images/bot_app_studio_version.PNG|Update version]]
+
+8. Now we just need to re-publish your App to the **App Catalog**, to do that go back to **Step 7** and follow those steps again.
+9. Finally, open your Adoption Hub and test your Bot!
