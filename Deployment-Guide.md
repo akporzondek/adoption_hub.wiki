@@ -247,4 +247,6 @@ One of the most exciting features of a Teams custom App created within the App S
 
 [[/images/bot_app_studio_manifest_2.PNG|Edit the Adoption App]]
 
-4. 
+4. Under **Capabilities**, navigate to **Bots**
+
+[[/images/bot_app_studio_bots_setup.PNG|Bots section]]
