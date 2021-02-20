@@ -10,8 +10,8 @@ To begin, you will need:
 * **AdoptionApp.zip** - Included here in the root area of the GitHub repository
 ## Step 1: Deploy M365 Learning Pathways (Optional)
 1. [Microsoft 365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions) is a customizable, on-demand learning solution designed to increase usage and adoption of Microsoft 365 services in your organization. It makes an excellent addition to the **Adoption App** given the broad range of learning topics it covers. 
-2. Ensure set up completed within your tenant, or 
-3. Provision M365 Learning Pathways into your tenant using one of the [available setup options](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions)
+2. Ensure set up is already completed within your tenant
+3. or Provision M365 Learning Pathways into your tenant using one of the [available setup options](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions)
 ## Step 2: Create SharePoint Online List for publishing of the Customer Success Training sessions
 For customers leveraging the Microsoft Retail Store teams to deliver instructor led training to their end users (CSTs), this List can be integrated into the AdoptionApp for publishing and registration of the training sessions. 
 1. This [SharePoint Online List](https://support.microsoft.com/en-us/office/create-a-list-0d397414-d95f-41eb-addd-5e6eff41b083#:~:text=Create%20a%20list.%201%20From%20the%20Lists%20app,list%20based%20on%20an%20Excel%20spreadsheet.%20More%20items) used to publish the Instructor Led Training Sessions provided by the Microsoft Training Team, complete with course information (Title, Date, Time) and registration links. 
