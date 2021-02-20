@@ -245,6 +245,6 @@ One of the most exciting features of a Teams custom App created within the App S
 2. Once you have located your **Bot ID**, copy it to your clipboard. 
 3. Next, navigate to the **App Studio** within Teams, and from the **Manifest menu**, click on the **Adoption App**
 
-[[/images/bot_app_studio_manifest.PNG|Edit the Adoption App]]
+[[/images/bot_app_studio_manifest_2.PNG|Edit the Adoption App]]
 
 4. 
