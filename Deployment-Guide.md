@@ -238,7 +238,13 @@ One of the most exciting features of a Teams custom App created within the App S
 
 ### 9a - You haven't met a Bot yet like Timon! 
 
-Our colleague Erik Olsson has spent the last 2 years building an amazing conversational support Bot for MS Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! And you can your Question and Answers pairs to Timon as well. Erik's Deployment Guide will step you through how to deploy Timon into your environment. Once you have completed those steps, come back here to **Step 9b** and add Timon to your now transformed Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
+Our colleague Erik Olsson has spent the last 2 years building an amazing conversational support Bot for MS Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! And you can your Question and Answers pairs to Timon as well. 
+
+Regards the handoff to a live Champion, give that aspect some thought as you work through the Timon Deployment Guide, as you will be instructed to identity an existing Team and Channel for the live handoff, as well as a Channel for feedback from your user community about the Bot. We recommend leveraging your existing Champions Team for the live handoff. And if you don't have a Champions Team, what a great time to build one and recruit some Champions (Enthusiastic power users) to aid your community. 
+
+[[/images/timon_handoff_feedback.PNG|Handoff and feedback]]
+
+Erik's Deployment Guide will step you through how to deploy Timon into your environment. Once you have completed those steps, come back here to **Step 9b** and add Timon to your now transformed Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
 
 [[/images/timon_2.PNG|Say Hi to Timon]]
 
