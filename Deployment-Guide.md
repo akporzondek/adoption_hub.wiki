@@ -236,8 +236,13 @@ The following options appear within **Test and Distribute**.
 
 One of the most exciting features of a Teams custom App created within the App Studio is the ability to add a conversational Bot. If you have an existing Bot already in your Teams environment, you can easily add it by following the steps here in **9a**. If you don't have a Bot, please jump ahead to **9b** so we can introduce you to Timon (Team-on)! 
 
-### 9a Add your existing Bot to your Adoption App
+### 9a - Add your existing Bot to your Adoption App
 
-1. If you have an existing Bot already created, then you are likely familiar with the Bot Framework ID that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption App. Below is an example of where to locate the Bot ID from within the manifest file. The manifest file can be opened with Notepad, so that you locate the needed Bot ID.
+1. If you have an existing Bot already created, then you are likely familiar with the **Bot Framework ID** that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption App. Below is an example of where to locate the **Bot ID** from within the manifest file. The manifest file can be opened with Notepad, so that you locate the needed **Bot ID**.
 
 [[/images/manifest_file.PNG|Example Bot manifest file]]
+
+2. Once you have located your Bot ID, copy it to your clipboard. 
+3. Next, navigate to the **App Studio** within Teams, and from the **Manifest menu**, click on the **Adoption App**
+
+[[/images/bot_app_studio_manifest.PNG|Edit the Adoption App]]
