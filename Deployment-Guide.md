@@ -242,9 +242,11 @@ Our colleague Erik Olsson has spent the last 2 years building an amazing convers
 
 Regarding the handoff to a live Champion, give that aspect some thought as you work through the **Timon Deployment Guide**, as you will be instructed to identity an existing Team and Channel for the live handoff, as well as a Channel for feedback from your user community about the Bot. We recommend leveraging your existing Champions Team for the live handoff. And if you don't have a Champions Team, what a great time to build one and recruit some Champions (Enthusiastic power users) to aid your community. 
 
-[[/images/timon_handoff_feedback.PNG|Handoff and feedback]]
+[[/images/timon_handoff_feedback_2.PNG|Handoff and feedback]]
 
-1. Erik's Deployment Guide will step you through how to deploy Timon into your environment. Once you have completed those steps, come back here to **Step 9b** and add Timon to your now transformed Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
+1. Erik's **Sway** will tell you more about Timon and the included **Deployment Guide** will step you through how to deploy Timon into your environment. Once you have completed those steps, come back here to **Step 9b**  _and add Timon to your now transformed Adoption Hub app!!!_
+
+### [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link) ###
 
 [[/images/timon_2.PNG|Say Hi to Timon]]
 
