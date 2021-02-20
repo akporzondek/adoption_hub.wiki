@@ -251,6 +251,7 @@ One of the most exciting features of a Teams custom App created within the App S
 
 [[/images/bot_app_studio_bots_setup.PNG|Bots section]]
 
-5. In the **Bot ID** section, click **Connect to a different bot id** and paste in the **Bot ID** you copied from your Bot's manifest file 
+5. In the **Bot ID** section, click **Connect to a different bot id** and paste in the **Bot ID** you copied from your Bot's manifest file, also within the **Scope** section, select **Personal**, this will your users have their own personal Chat experience with the Bot. 
+6. Click **Save** 
 
 [[/images/bot_app_studio_bots_config.PNG|Bot config]]
