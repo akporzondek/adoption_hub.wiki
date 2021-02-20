@@ -236,7 +236,11 @@ The following options appear within **Test and Distribute**.
 
 One of the most exciting features of a Teams custom App created within the App Studio is the ability to add a conversational Bot. If you have an existing Bot already in your Teams environment, you can easily add it by following the steps ahead in **9b**. If you don't have a Bot, we are super excited to introduce you to Timon (Team-on) here in Step 9a! 
 
-### 9a - You haven't met a Bot yet like Timon! Our colleague Erik Olsson has spent the last 2 years building an amazing conversational suppot Bot for Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! Erik's Deployment Guide will step you through hoe to deploy Timon. Once you have completed those steps, come back here to Step 9b and add Timon to your now Adoption Hub app!!! [Timon](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
+### 9a - You haven't met a Bot yet like Timon! 
+
+Our colleague Erik Olsson has spent the last 2 years building an amazing conversational suppot Bot for Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! Erik's Deployment Guide will step you through hoe to deploy Timon. Once you have completed those steps, come back here to Step 9b and add Timon to your now Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
+
+[[/images/timon.PNG|Say Hi to Timon]]
 
 ### 9b - Add your existing Bot to your Adoption App
 
