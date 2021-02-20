@@ -234,9 +234,11 @@ The following options appear within **Test and Distribute**.
 
 ## Step 9: Add a Bot to your Adoption App to transform it to your Adoption Hub
 
-One of the most exciting features of a Teams custom App created within the App Studio is the ability to add a conversational Bot. If you have an existing Bot already in your Teams environment, you can easily add it by following the steps here in **9a**. If you don't have a Bot, please jump ahead to **9b** so we can introduce you to Timon (Team-on)! 
+One of the most exciting features of a Teams custom App created within the App Studio is the ability to add a conversational Bot. If you have an existing Bot already in your Teams environment, you can easily add it by following the steps ahead in **9b**. If you don't have a Bot, we are super excited to introduce you to Timon (Team-on) here in Step 9a! 
 
-### 9a - Add your existing Bot to your Adoption App
+### 9a - You haven't met a Bot yet like Timon! Our colleague Erik Olsson has spent the last 2 years building an amazing conversational suppot Bot for Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! Erik's Deployment Guide will step you through hoe to deploy Timon. Once you have completed those steps, come back here to Step 9b and add Timon to your now Adoption Hub app!!! [Timon](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
+
+### 9b - Add your existing Bot to your Adoption App
 
 1. If you have an existing Bot already created, then you are likely familiar with the **Bot Framework ID** that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption App. Below is an example of where to locate the **Bot ID** from within the manifest file. The manifest file can be opened with Notepad, so that you locate the needed **Bot ID**.
 
