@@ -238,7 +238,7 @@ One of the most exciting features of a Teams custom App created within the App S
 
 ### 9a - You haven't met a Bot yet like Timon! 
 
-Our colleague Erik Olsson has spent the last 2 years building an amazing conversational suppot Bot for Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! Erik's Deployment Guide will step you through hoe to deploy Timon. Once you have completed those steps, come back here to Step 9b and add Timon to your now Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
+Our colleague Erik Olsson has spent the last 2 years building an amazing conversational support Bot for Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! And you can your Question and Answers pairs to Timon as well. Erik's Deployment Guide will step you through hoe to deploy Timon. Once you have completed those steps, come back here to Step 9b and add Timon to your now Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
 
 [[/images/timon_2.PNG|Say Hi to Timon]]
 
