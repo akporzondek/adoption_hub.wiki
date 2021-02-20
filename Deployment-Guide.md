@@ -256,28 +256,33 @@ Regarding the handoff to a live Champion, give that aspect some thought as you w
 
 [[/images/manifest_file.PNG|Example Bot manifest file]]
 
-2. Once you have located your **Bot ID**, copy it to your clipboard. 
-3. Next, navigate to the **App Studio** within Teams, and from the **Manifest menu**, click on the **Adoption App**
+2. If you built your Bot with **Power Virtual Agents** (like Timon), you can find your Bot's ID (App ID) here within the **Publish** menu of **Power Virtual Agents**.  
+
+[[/images/pva_app_id.PNG|PVA App ID]]
+
+3. Copy the **Bot ID**, copy it to your clipboard. 
+
+4. Next, navigate to the **App Studio** within Teams, and from the **Manifest menu**, click on the **Adoption App**
 
 [[/images/bot_app_studio_manifest_2.PNG|Edit the Adoption App]]
 
-4. Under **Capabilities**, navigate to **Bots** and click **Set up**
+5. Under **Capabilities**, navigate to **Bots** and click **Set up**
 
 [[/images/bot_app_studio_bots_setup.PNG|Bots section]]
 
-5. In the **Bot ID** section, click **Connect to a different bot id** and paste in the **Bot ID** you copied from your Bot's manifest file, also within the **Scope** section, select **Personal**, this will your users have their own personal Chat experience with the Bot. 
+6. In the **Bot ID** section, click **Connect to a different bot id** and paste in the **Bot ID** you copied from your Bot's manifest file, also within the **Scope** section, select **Personal**, this will your users have their own personal Chat experience with the Bot. 
 
-6. Click **Save** 
+7. Click **Save** 
 
 
 [[/images/bot_app_studio_bots_config.PNG|Bot config]]
 
-7. Before publishing your changes to the App, navigate to the **App details** section within the App Studio and modify your app **Version** to a new revision level. 
+8. Before publishing your changes to the App, navigate to the **App details** section within the App Studio and modify your app **Version** to a new revision level. 
 
 [[/images/bot_app_studio_version.PNG|Update version]]
 
-8. Now we just need to re-publish your App to the **App Catalog**, to do that go back to **Step 7** and repeat those steps to update the App in your catalog with the new version.
+9. Now we just need to re-publish your App to the **App Catalog**, to do that go back to **Step 7** and repeat those steps to update the App in your catalog with the new version.
 
-9. Finally, open your updated App and test your Bot by navigating to the Chat tab. If you deployed Timon, it will look like the image below and Timon will guide you from there! 
+10. Finally, open your updated App and test your Bot by navigating to the Chat tab. If you deployed Timon, it will look like the image below and Timon will guide you from there! 
 
 [[/images/testing_timon.PNG|Say Hi to Timon]]
