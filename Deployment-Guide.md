@@ -234,11 +234,11 @@ The following options appear within **Test and Distribute**.
 
 ## Step 9: Add a Bot to your Adoption App to transform it to your Adoption Hub
 
-One of the most exciting features of a Teams custom App created within the App Studio is the ability to add a conversational Bot. If you have an existing Bot already in your Teams environment, you can easily add it by following the steps ahead in **9b**. If you don't have a Bot, we are super excited to introduce you to Timon (Team-on) here in Step 9a! 
+One of the most exciting features of a Teams custom App created within the App Studio is the ability to add a Bot, one that can answer questions for you in a conversational fashion. If you have an existing Bot already in your Teams environment, you can easily add it by following the steps ahead in **9b**. If you don't have a Bot, we are super excited to introduce you to **Timon (pronounced Team-on!)** here in Step 9a! 
 
 ### 9a - You haven't met a Bot yet like Timon! 
 
-Our colleague Erik Olsson has spent the last 2 years building an amazing conversational support Bot for Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! And you can your Question and Answers pairs to Timon as well. Erik's Deployment Guide will step you through hoe to deploy Timon. Once you have completed those steps, come back here to Step 9b and add Timon to your now Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
+Our colleague Erik Olsson has spent the last 2 years building an amazing conversational support Bot for MS Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! And you can your Question and Answers pairs to Timon as well. Erik's Deployment Guide will step you through how to deploy Timon into your environment. Once you have completed those steps, come back here to **Step 9b** and add Timon to your now transformed Adoption Hub app!!! [Timon Sway and Deployment Guide](https://sway.office.com/RhKSBJ4TehvB8s5W?ref=Link)
 
 [[/images/timon_2.PNG|Say Hi to Timon]]
 
