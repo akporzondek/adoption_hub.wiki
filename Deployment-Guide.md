@@ -258,6 +258,7 @@ Our colleague Erik Olsson has spent the last 2 years building an amazing convers
 [[/images/bot_app_studio_bots_setup.PNG|Bots section]]
 
 5. In the **Bot ID** section, click **Connect to a different bot id** and paste in the **Bot ID** you copied from your Bot's manifest file, also within the **Scope** section, select **Personal**, this will your users have their own personal Chat experience with the Bot. 
+
 6. Click **Save** 
 
 
@@ -268,6 +269,7 @@ Our colleague Erik Olsson has spent the last 2 years building an amazing convers
 [[/images/bot_app_studio_version.PNG|Update version]]
 
 8. Now we just need to re-publish your App to the **App Catalog**, to do that go back to **Step 7** and repeat those steps to update the App in your catalog with the new version.
-9. Finally, open your updated Adoption Hub and test your Bot by navigating to the Chat tab. Timon will guide you from there! 
+
+9. Finally, open your updated App and test your Bot by navigating to the Chat tab. If you deployed Timon, it will look like the image below and Timon will guide you from there! 
 
 [[/images/testing_timon.PNG|Say Hi to Timon]]
