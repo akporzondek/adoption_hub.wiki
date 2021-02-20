@@ -160,7 +160,7 @@ The following options appear within **Test and Distribute**.
 3. Click the **Download** button. This will download a zip file to your default download location.
 4. Proceed to **Step 8b**.
 
-## Step 8: Manage and pin the App to your Team’s environment (See 8b for Government Community Cloud (GCC) tenants).
+## Step 8: Manage and pin the App to your Team’s environment (See 8b for Government Community Cloud (GCC) tenants)
 
 ### 8a (For Commercial tenants) Management and distribution of the created Teams App is managed within the **Teams Admin Center** 
 1. Browse to [https://admin.teams.microsoft.com](https://admin.teams.microsoft.com)
@@ -231,3 +231,11 @@ The following options appear within **Test and Distribute**.
 11. **Notes**
     * You may need to wait a couple of days for the changes made to propagate through the Office 365 and Teams service.
     * If you try to use the app immediately, some tabs of the app will not work as expected via the web client and/or desktop client
+
+## Step 9: Add a Bot to your Adoption App to transform it to your Adoption Hub
+
+One of the most exciting features of a Teams custom App created within the App Studio is the ability to add a conversational Bot. If you have an existing Bot already in your Teams environment, you can easily add it by following the steps here in **9a**. If you don't have a Bot, please jump ahead to **9b** so we can introduce you to Timon (Team-on)! 
+
+### 9a Add your existing Bot to your Adoption App
+
+1. If you have an existing Bot already created, then you are likely familiar with the Bot Framework ID that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption App. 
