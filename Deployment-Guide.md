@@ -267,5 +267,7 @@ Our colleague Erik Olsson has spent the last 2 years building an amazing convers
 
 [[/images/bot_app_studio_version.PNG|Update version]]
 
-8. Now we just need to re-publish your App to the **App Catalog**, to do that go back to **Step 7** and follow those steps again.
-9. Finally, open your Adoption Hub and test your Bot!
+8. Now we just need to re-publish your App to the **App Catalog**, to do that go back to **Step 7** and repeat those steps to update the App in your catalog with the new version.
+9. Finally, open your updated Adoption Hub and test your Bot by navigating to the Chat tab. Timon will guide you from there! 
+
+[[/images/testing_timon.PNG|Say Hi to Timon]]
