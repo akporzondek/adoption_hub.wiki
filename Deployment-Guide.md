@@ -238,4 +238,6 @@ One of the most exciting features of a Teams custom App created within the App S
 
 ### 9a Add your existing Bot to your Adoption App
 
-1. If you have an existing Bot already created, then you are likely familiar with the Bot Framework ID that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption App. 
+1. If you have an existing Bot already created, then you are likely familiar with the Bot Framework ID that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption App. Below is an example of where to locate the Bot ID from within the manifest file. The manifest file can be opened with Notepad, so that you locate the needed Bot ID.
+
+[[/images/manifest_file.PNG|Example Bot manifest file]]
