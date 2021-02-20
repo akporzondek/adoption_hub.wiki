@@ -2,7 +2,7 @@
 
 To begin, you will need:
 * [M365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/) or existing intranet site for adoption and learning
-* Optional - Engagement with MS Retail Store Training program, also known as Customer Success Training (Contact CSM/Account Team)
+* Optional - Engagement with MS Retail Store Training program, also known as Customer Success Training (Contact your CSM/Account Team)
 * Individual(s) responsible for Azure Active Directory administration - [Azure Active Directory Admin](https://portal.azure.com/) (portal.azure.com)
 * Individual(s) responsible for Microsoft Teams administration - [MS Teams Admin](https://admin.teams.microsoft.com/) (admin.teams.microsoft.com)
 * Access to [App Studio](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview), a Microsoft App for creating Teams Apps within Teams
