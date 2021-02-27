@@ -43,7 +43,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
    * **Short name** - Rename (Suggestion [OrgName]Ready, i.e. ContosoReady)
    * **Full name** - Rename to match short name
-   * **App ID** - Confirm ID: **87e22fe1-811d-4994-a9d3-c4d68fef9b8a**. Do not click **Generate**
+   * **App ID** - Confirm ID: **87e22fe1-811d-4994-a9d3-c4d68fef9b8a**. Do not click the **Generate** button
    * **Package Name** - com.contoso.adoptionapp
    * **Version** - Reset to 1.0.0
    * **Short description** - Feel free to use what is there or modify
