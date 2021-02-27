@@ -19,7 +19,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 2. If leveraging Learning Pathways, create the List in the that existing site. Otherwise, create the List within an existing site that all of your users have permissions to. 
 3. Required Columns
 
-[[/images/required_columns.PNG|Required columns]]
+[[/images/required_columns_2.PNG|Required columns]]
 
 4. Populate list with content schedule from MS Retail store
    * Option 1 – Manual - Review the information provided by store and enter into the list
