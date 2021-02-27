@@ -19,7 +19,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 2. If leveraging Learning Pathways, create the List in the that existing site. Otherwise, create the List within an existing site that all of your users have permissions to. 
 3. Required Columns
 
-[[/images/required_columns.PNG|Required columns]]
+[[/images/required_columns_2.PNG|Required columns]]
 
 4. Populate list with content schedule from MS Retail store
    * Option 1 – Manual - Review the information provided by store and enter into the list
@@ -39,11 +39,11 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
  
 4. Under **Details**, navigate to **App Details**
 
-[[/images/app_studio_get_details.PNG|Get details]]
+[[/images/app_studio_get_details_app.PNG|Get details]]
 
    * **Short name** - Rename (Suggestion [OrgName]Ready, i.e. ContosoReady)
    * **Full name** - Rename to match short name
-   * **App ID** - Click **Generate**
+   * **App ID** - Confirm ID: **87e22fe1-811d-4994-a9d3-c4d68fef9b8a**. Do not click the **Generate** button
    * **Package Name** - com.contoso.adoptionapp
    * **Version** - Reset to 1.0.0
    * **Short description** - Feel free to use what is there or modify
