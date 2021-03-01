@@ -94,7 +94,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
       * Content URL - Use your IT Intranet Link - modified (see syntax guidance above)
       * Web URL - Use your IT intranet Link - cut and pasted
 
-6. Within the **Finish **section, click **Domains and permissions**
+6. Within the **Finish** section, click **Domains and permissions**
    * **Valid Domains** section - this section will automatically pull all domains necessary from tabs
      * Review Domains from your Tabs
      * Remove any domains that were specific to the demo tenant it was created on. May be contained in the “Additional valid domains” section. 
