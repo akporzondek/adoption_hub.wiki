@@ -35,7 +35,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 [[/images/app_studio_import.PNG|Import]]
 
-3. Select https://github.com/akporzondek/adoption_hub/raw/main/AdoptionApp%20(1.5.1).zip from where you saved the provided file
+3. Select [AdoptionApp.zip (1.5.1)](https://github.com/akporzondek/adoption_hub/raw/main/AdoptionApp%20(1.5.1).zip) from where you saved the provided file
  
 4. Under **Details**, navigate to **App Details**
 
