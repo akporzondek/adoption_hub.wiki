@@ -7,7 +7,6 @@ To begin, you will need:
 * Individual(s) responsible for Microsoft Teams administration - [MS Teams Admin](https://admin.teams.microsoft.com/) (admin.teams.microsoft.com)
 * Access to [App Studio](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview), a Microsoft App for creating Teams Apps within Teams
 * Access to [Power Virtual Agents in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), a Microsoft App for creating Bots in Teams 
-* [AdoptionHub (2.0.1)](https://github.com/akporzondek/adoption_hub/raw/main/AdoptionHub%20(2.0.1).zip) - Included here in the root area of the GitHub repository
 
 ## Step 1: Deploy M365 Learning Pathways (Optional)
 1. [Microsoft 365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions) is a customizable, on-demand learning solution designed to increase usage and adoption of Microsoft 365 services in your organization. It makes an excellent addition to the **Adoption App** given the broad range of learning topics it covers. 
@@ -31,30 +30,28 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 [[/images/app_studio.PNG|App Studio]]
 
-2. In **App Studio**, click the **Manifest Editor** tab and select **Import an existing app**
+2. In **App Studio**, click the **Manifest Editor** tab and select **Create a new app**
 
 [[/images/app_studio_import.PNG|Import]]
-
-3. Select [AdoptionHub (2.0.1)](https://github.com/akporzondek/adoption_hub/raw/main/AdoptionHub%20(2.0.1).zip) from where you saved the provided file
  
-4. Under **Details**, navigate to **App Details**
+3. Under **Details**, navigate to **App Details**
 
 [[/images/app_studio_get_details_hub.PNG|Get details]]
 
-   * **Short name** - Rename (Suggestion [OrgName]Ready, i.e. ContosoReady)
-   * **Full name** - Rename to match short name
-   * **App ID** - Confirm ID: **1cef9a59-62ec-418a-9666-2b3afc2d2cb0**
+   * **Short name** - Insert your desired name for the App (Suggestion [OrgName]Ready, i.e. ContosoReady)
+   * **Full name** - Insert a more complete name if you desire for the attributes of the App
+   * **App ID** - Copy and then paste this ID: **1cef9a59-62ec-418a-9666-2b3afc2d2cb0**
      * **Note**: Do not click the Generate button
-   * **Package Name** - com.contoso.adoptionapp
-   * **Version** - Reset to 1.0.0
-   * **Short description** - Feel free to use what is there or modify
-   * **Full description** - Feel free to use what is there or modify (Note, cannot contain same text from Short description)
-   * **Developer/Company Name** - Replace with Organization Name
-   * **Website** - replace with Organization home page
+   * **Package Name** - Insert your desired App name in this syntax: Example: com.contoso.adoptionapp
+   * **Version** - Insert 1.0.0
+   * **Short description** - Copy and then paste this, or modify however you like: **An app that accelerates technology adoption across an organization**
+   * **Full description** - Copy and then past this, or modify however you like: **The Adoption App leverages Teams as a Platform integrating AppStudio, Power Virtual Agent & Power Automate to ramp up end users on various technology platforms quickly, enabling organizations to realize the breadth and power of their technology.​** (Note, cannot contain same text from Short description)
+   * **Developer/Company Name** - Insert your Organization Name
+   * **Website** - Insert your public facing Organization website
    * **MPN ID** – Not applicable, leave blank
    * **Privacy statement** - Insert org url (must include /privacy at the end)
    * **Terms of use** - Insert org url (must include /termsofuse at the end)
-   * **Branding section** - Feel free to use what's there or modify (size requirements are firm)
+   * **Branding section** - Insert an Icon that you would like to use for the Adoption Hub. (Note - size requirements are firm)
    * **Loading Indicator** - leave unchecked
    * **Fullscreen mode** - leave unchecked
 
@@ -73,26 +70,28 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
      * Each personal tab requires a unique Entity ID
 
   * Review/edit the following tabs in the section **Add a personal tab**
-    * Tab name: **Feedback Form**
-      * Entity ID - Rename to suit your needs
-      * Content Url – Use same url from MS Forms to share
-      * Web Url - Use same url from MS Forms to share 
-    * Tab name: **MS Teams How-To**
-      * Entity ID - Rename to suit your needs
-      * Content Url - Leave as is
-      * Web Url - Leave as is
-    * Tab name: **MS Learning Pathways**
-      * Entity ID - Rename to suit your needs 
-      * Content URL - Use your Trainings List Link - modified (see syntax guidance )
-      * Web URL - Use your Trainings List Link - cut and pasted
-    * Tab name: **Instructor-led Training**
-      * Entity ID - Rename to suit your needs 
-      * Content URL - Use your Trainings List Link - modified (see syntax guidance above)
-      * Web URL - Use your Trainings List Link - cut and pasted
     * Tab name: **Technology Home**
       * Entity ID - Rename to suit your needs 
       * Content URL - Use your IT Intranet Link - modified (see syntax guidance above)
       * Web URL - Use your IT intranet Link - cut and pasted
+    * Tab name: **Instructor-led Training**
+      * Entity ID - Rename to suit your needs 
+      * Content URL - Insert your Trainings List Link - modified (see syntax guidance above)
+      * Web URL - Insert your Trainings List Link - cut and pasted
+    * Tab name: **MS Learning Pathways**
+      * Entity ID - Rename to suit your needs 
+      * Content URL - Insert your Learning Pathways Link - modified (see syntax guidance above)
+      * Web URL - Insert your Learning Pathways Link
+    * Tab name: **MS Teams How-To**
+      * Entity ID - Rename to suit your needs
+      * Content Url - Copy and then paste: **https://support.office.com/f1/topic/1d5c12d3-37cb-44a0-ab21-5539ce9ccd5a?NS=msftteams**
+      * Web Url - **Copy and then paste: https://support.office.com/article/Microsoft-Teams-video-training-4f108e54-240b-4351-8084-b1089f0d21d7**
+    * Tab name: Insert **Feedback Form**
+      * Entity ID - Insert to suit your needs
+      * Content Url – Insert the url from MS Forms, i.e. the Sharing link 
+      * Web Url - Insert the url from MS Forms, i.e. the Sharing link 
+
+
 
 6. Within the **Finish** section, click **Domains and permissions**
    * **Valid Domains** section - this section will automatically pull all domains necessary from tabs
