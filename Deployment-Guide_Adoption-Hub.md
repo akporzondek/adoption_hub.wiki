@@ -71,19 +71,19 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
   * Review/edit the following tabs in the section **Add a personal tab**
     * Tab name: **Technology Home**
-      * Entity ID - Rename to suit your needs 
+      * Entity ID - Insert: **technologyhome** or rename to suit your needs 
       * Content URL - Use your IT Intranet Link - modified (see syntax guidance above)
       * Web URL - Use your IT intranet Link - cut and pasted
     * Tab name: **Instructor-led Training**
-      * Entity ID - Rename to suit your needs 
+      * Entity ID - Insert: **instructorledtraining** or rename to suit your needs
       * Content URL - Insert your Trainings List Link - modified (see syntax guidance above)
       * Web URL - Insert your Trainings List Link - cut and pasted
     * Tab name: **MS Learning Pathways**
-      * Entity ID - Rename to suit your needs 
+      * Entity ID - Insert: **mslearningpathways** or rename to suit your needs
       * Content URL - Insert your Learning Pathways Link - modified (see syntax guidance above)
       * Web URL - Insert your Learning Pathways Link
     * Tab name: **MS Teams How-To**
-      * Entity ID - Rename to suit your needs
+      * Entity ID - Insert: **msteamshowto** or rename to suit your needs
       * Content Url - Copy and then paste: **https://support.office.com/f1/topic/1d5c12d3-37cb-44a0-ab21-5539ce9ccd5a?NS=msftteams**
       * Web Url - **Copy and then paste: https://support.office.com/article/Microsoft-Teams-video-training-4f108e54-240b-4351-8084-b1089f0d21d7**
     * Tab name: Insert **Feedback Form**
