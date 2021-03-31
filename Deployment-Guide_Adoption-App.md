@@ -63,8 +63,6 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 [[/images/app_studio_tabs.PNG|Tabs]]
 
    * Notes before moving on
-     * Determine the order of your tabs (Left to right)
-     * Then enter in reverse order (right to left)
      * Each personal tab requires two links
        * Content URL - https://[domainUrl]/_layouts/15/teamslogon.aspx?SPFX=true&dest=[pageUrl]
          * Update the URL based on your own tenant details. Example URL would be https://contoso.sharepoint.com/_layouts/15/teamslogon.aspx?SPFX=true&dest=/sites/theperspective/SitePages/Home.aspx
