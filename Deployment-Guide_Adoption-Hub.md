@@ -30,11 +30,12 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 [[/images/app_studio.PNG|App Studio]]
 
-2. In **App Studio**, click the **Manifest Editor** tab and select **Create a new app**
+2. In **App Studio**, click the **Manifest Editor** tab and select **Import an existing app**
 
 [[/images/app_studio_import.PNG|Import]]
  
-3. Under **Details**, navigate to **App Details**
+3. Select [AdoptionHub.zip (2.0.1)](https://github.com/akporzondek/adoption_hub/raw/main/AdoptionHub%20(2.0.1).zip) from where you saved the provided file
+4. Under **Details**, navigate to **App Details**
 
 [[/images/app_studio_get_details_hub.PNG|Get details]]
 
@@ -60,8 +61,6 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 [[/images/app_studio_tabs.PNG|Tabs]]
 
    * Notes before moving on
-     * Determine the order of your tabs (Left to right)
-     * Then enter in reverse order (right to left)
      * Each personal tab requires two links
        * Content URL - https://[domainUrl]/_layouts/15/teamslogon.aspx?SPFX=true&dest=[pageUrl]
          * Update the URL based on your own tenant details. Example URL would be https://contoso.sharepoint.com/_layouts/15/teamslogon.aspx?SPFX=true&dest=/sites/theperspective/SitePages/Home.aspx
