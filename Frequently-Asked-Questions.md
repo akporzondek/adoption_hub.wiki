@@ -22,9 +22,9 @@ A: Example, you wish to pin the following modern SharePoint communication site a
 
 To do so, fill in the in the Tab properties fields as follows ([See Step 4 in the Deployment Guide for additional information](https://github.com/akporzondek/adoption_hub/wiki/Deployment-Guide_Adoption-Hub#step-4-import-and-customize-the-teams-app))
 
-**Content URL:** https://contoso.sharepoint.com/_layouts/15/teamslogon.aspx?SPFX=true&dest=/sites/theperspective/SitePages/Home.aspx
+* **Content URL:** https://contoso.sharepoint.com/_layouts/15/teamslogon.aspx?SPFX=true&dest=/sites/theperspective/SitePages/Home.aspx
 
-**Website URL:** https://contoso.sharepoint.com/sites/theperspective/SitePages/Home.aspx
+* **Website URL:** https://contoso.sharepoint.com/sites/theperspective/SitePages/Home.aspx
 
 Take note of the string that has been inserted in the middle of the your original Website URL which is required for the Content URL: **/_layouts/15/teamslogon.aspx?SPFX=true&dest=/**
 
