@@ -1,12 +1,21 @@
-## Prerequisites (not all required)
+## Prerequisites
 
 To begin, you will need:
-* [M365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/) or existing intranet site for adoption and learning
-* Optional - Engagement with MS Retail Store Training program, also known as Customer Success Training (Contact your CSM/Account Team)
-* Individual(s) responsible for Azure Active Directory administration - [Azure Active Directory Admin](https://portal.azure.com/) (portal.azure.com)
-* Individual(s) responsible for Microsoft Teams administration - [MS Teams Admin](https://admin.teams.microsoft.com/) (admin.teams.microsoft.com)
-* Access to [App Studio](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview), a Microsoft App for creating Teams Apps within Teams
-* Access to [Power Virtual Agents in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), a Microsoft App for creating Bots in Teams 
+
+* Required:
+  * Access to [App Studio](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview), a Microsoft App for creating Teams Apps within Teams
+    * **Note** - App Studio is categorized as a 3rd party app in the Teams app catalog. If your policies prevent the use of 3rd party apps in Teams, you will need to adjust your policy to allow the use of App Studio for whoever is deploying the Adoption Hub.
+  * Access to [Power Virtual Agents in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), a Microsoft App for creating Bots in Teams 
+  * Individual(s) responsible for Microsoft Teams administration - [MS Teams Admin](https://admin.teams.microsoft.com/) (admin.teams.microsoft.com)  
+  * Individual(s) responsible for Azure Active Directory administration - [Azure Active Directory Admin](https://portal.azure.com/) (portal.azure.com)
+
+
+
+* Optional:
+  * An existing modern SharePoint communication site that serves as a landing page for your adoption project and a site that host links to other helpful sites and resources
+  * [M365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/) or existing intranet site for adoption and learning
+  * Engagement with MS Retail Store Training program, also known as Customer Success Training (Contact your CSM/Account Team)
+
 
 ## Step 1: Deploy M365 Learning Pathways (Optional)
 1. [Microsoft 365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions) is a customizable, on-demand learning solution designed to increase usage and adoption of Microsoft 365 services in your organization. It makes an excellent addition to the **Adoption Hub** given the broad range of learning topics it covers. 
@@ -21,8 +30,7 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 [[/images/required_columns_2.PNG|Required columns]]
 
 4. Populate list with content schedule from MS Retail store
-   * Option 1 – Manual - Review the information provided by store and enter into the list
-   * Option 2 – [Automated via an available Power Automate with setup instructions](https://github.com/akporzondek/adoption_hub/tree/main/optional_addons/cst_integration) 
+
 ## Step 3: Create Feedback Form with MS Forms
 1. If desired, create your end user feedback for with [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) helps get feedback effortlessly with surveys, polls, and quizzes. The form can then be published within the App as its own tab.
 ## Step 4: Import and customize the Teams App
@@ -39,20 +47,20 @@ For customers leveraging the Microsoft Retail Store teams to deliver instructor 
 
 [[/images/app_studio_get_details_hub.PNG|Get details]]
 
-   * **Short name** - Insert your desired name for the App (Suggestion [OrgName]Ready, i.e. ContosoReady)
-   * **Full name** - Insert a more complete name if you desire for the attributes of the App
-   * **App ID** - Copy and then paste this ID: **1cef9a59-62ec-418a-9666-2b3afc2d2cb0**
-     * **Note**: Do not click the Generate button
-   * **Package Name** - Insert your desired App name in this syntax: Example: com.contoso.adoptionapp
-   * **Version** - Insert 1.0.0
-   * **Short description** - Copy and then paste this, or modify however you like: **An app that accelerates technology adoption across an organization**
-   * **Full description** - Copy and then past this, or modify however you like: **The Adoption App leverages Teams as a Platform integrating AppStudio, Power Virtual Agent & Power Automate to ramp up end users on various technology platforms quickly, enabling organizations to realize the breadth and power of their technology.​** (Note, cannot contain same text from Short description)
-   * **Developer/Company Name** - Insert your Organization Name
-   * **Website** - Insert your public facing Organization website
+   * **Short name** - Keep this name or rename if you like (Suggestion [OrgName]Ready, i.e. ContosoReady)
+   * **Full name** - Rename to match short name
+   * **App ID** - Confirm this ID: **1cef9a59-62ec-418a-9666-2b3afc2d2cb0**
+     * **Note**: DO NOT CLICK THE GENERATE BUTTON
+   * **Package Name** - Example: com.contoso.adoptionhub
+   * **Version** - Enter 1.0.0
+   * **Short description** - Feel free to use what is there or modify
+   * **Full description** - Feel free to use what is there or modify (Note, cannot contain same text from Short description
+   * **Developer/Company Name** - Replace with your Organization Name
+   * **Website** - Replace with your public facing Organization website
    * **MPN ID** – Not applicable, leave blank
-   * **Privacy statement** - Insert org url (must include /privacy at the end)
-   * **Terms of use** - Insert org url (must include /termsofuse at the end)
-   * **Branding section** - Insert an Icon that you would like to use for the Adoption Hub. (Note - size requirements are firm)
+   * **Privacy statement** - Replace with your public facing Organization website
+   * **Terms of use** - Replace with your public facing Organization website
+   * **Branding section** - Keep the existing icons or replace with custom ones that you would like to use for the Adoption Hub. (Note - size requirements are firm)
    * **Loading Indicator** - leave unchecked
    * **Fullscreen mode** - leave unchecked
 
