@@ -1,3 +1,13 @@
+**Q:** How long does it take to deploy Adoption Hub? 
+
+**A:** On average, it takes approximately 2 to 3 hours to deploy the Adoption Hub, complete with the bot Timon. This is dependent on the [required prerequisites](https://github.com/akporzondek/adoption_hub/wiki/Deployment-Guide_Adoption-Hub#prerequisites-not-all-required) being in place. 
+
+**Q:** Is there assistance available to deploy Adoption Hub and the Timon bot?
+
+**A:** Yes! Guided assistance is available on a complimentary basis via one of our partners **CrossFuze**. [Click here to learn more and to request assistance.](https://pages.crossfuze.com/microsoft-teams-adoption-hub-implementation-guidance-by-crossfuze)
+
+***
+
 **Q:** Can any site be pinned as a personal tab in the Adoption Hub?
 
 **A:** Modern SharePoint communications sites are eligible for pinning as personal tabs in the Adoption Hub. If you have other sites that you wish to publish, it is best to create links to those on your selected modern SharePoint communication site. 
