@@ -206,7 +206,7 @@ Regarding the handoff to a live Champion, give that aspect some thought as you w
 
 [[/images/timon_2.PNG|Say Hi to Timon]]
 
-### 9b - Add your existing Bot to your Adoption App
+### 9b - Add your existing Bot or Timon to your Adoption Hub
 
 1. If you have an existing Bot already created or if you have juts finished with the installation of Timon, then you may be familiar with the **Bot Framework ID** that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption Hub. Below is an example of where to locate the **Bot ID** from within the manifest file. The manifest file can be opened with Notepad, so that you locate the needed **Bot ID**.
 
