@@ -194,7 +194,7 @@ One of the most exciting features of a Teams custom App created within the App S
 
 ### 9a - You haven't met a Bot yet like Timon! 
 
-Our colleague Erik Olsson has spent the last 2 years building an amazing conversational support Bot for MS Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! And you can your Question and Answers pairs to Timon as well. 
+Our colleague Erik Olsson has spent the last two years building an amazing conversational support Bot for MS Teams and other M365 solutions. Not only does this bot answer over 100 questions, it will also hand you off to an Adoption Champion within your environment to assist you even further! And you can your Question and Answers pairs to Timon as well. 
 
 Regarding the handoff to a live Champion, give that aspect some thought as you work through the **Timon Deployment Guide**, as you will be instructed to identity an existing Team and Channel for the live handoff, as well as a Channel for feedback from your user community about the Bot. We recommend leveraging your existing Champions Team for the live handoff. And if you don't have a Champions Team, what a great time to build one and recruit some Champions (Enthusiastic power users) to aid your community. 
 
