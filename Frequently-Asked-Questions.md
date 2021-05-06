@@ -1,3 +1,9 @@
+**Q: Who created the Adoption Hub?**
+
+A. The Adoption Hub was an app created by a community of customers and CSM's.
+
+***
+
 **Q: How long does it take to deploy Adoption Hub?**
 
 A: On average, it takes approximately 2 to 3 hours to deploy the Adoption Hub, complete with the bot Timon. This is dependent on the [required prerequisites](https://github.com/akporzondek/adoption_hub/wiki/Deployment-Guide_Adoption-Hub#prerequisites-not-all-required) being in place. 
