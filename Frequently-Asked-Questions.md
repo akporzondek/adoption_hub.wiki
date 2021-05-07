@@ -22,7 +22,7 @@ A: Modern SharePoint communications sites are eligible for pinning as personal t
 
 ***
 
-**Q5: How do you pin a modern SharePoint communication site as a personal tab in the Adoption?**
+**Q5: How do you pin a modern SharePoint communication site as a personal tab in the Adoption? (Note - this guidance also applies to publishing a SharePoint List in the Adoption Hub, for Instructor-Led training registration as an example)**
 
 A: Example, you wish to pin the following modern SharePoint communication site as a personal tab in the Adoption Hub: https://contoso.sharepoint.com/sites/theperspective/SitePages/Home.aspx
 
