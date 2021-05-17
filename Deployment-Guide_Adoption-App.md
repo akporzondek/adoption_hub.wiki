@@ -124,9 +124,8 @@ Return to the **App Studio** app within Teams to paste the copied AAD App ID
 3. Under **Single-Sign-On**
    * Type in the URL for your tenant's SharePoint Online root site, replacing current demo tenant info
  
-## Step 7: Publish the App to your tenant’s App Catalog (See 7b for Government Community Cloud (GCC) tenants)
+## Step 7: Publish the App to your tenant’s App Catalog (This is now the same for both commercial and GCC tenants)
 
-### 7a (For Commercial tenants) - Publishing of the App occurs within the **App Studio** app.
 1. From within the **App Studio** app, navigate to the **Step 3 - Finish** area and click **Test and Distribute**
 2. Check for any errors within the App. If there are any errors, they will appear under the **Description** area to the far right. Most errors can be addressed by revisiting completed fields and ensuring they have been populated according to the instructions and required syntax for the specific field.  
 The following options appear within **Test and Distribute**
@@ -144,26 +143,8 @@ The following options appear within **Test and Distribute**
 
 [[/images/app_studio_appcatalog.PNG|App Catalog]]
 
-5. Proceed to **Step 8a**
+## Step 8: Manage and pin the App to your Team’s environment
 
-### 7b (For Government Community Cloud (GCC) tenants) - Publishing of the App occurs within the **App Studio** app for testing but gets uploaded to the tenant app catalog via the **Teams client** (web or desktop).
-
-1. From within the **App Studio** app, navigate to the **Step 3 - Finish** area and click **Test and Distribute**.
-2. Check for any errors within the App. If there are any errors, they will appear under the **Description** area to the far right. Most errors can be addressed by revisiting completed fields and ensuring they have been populated according to the instructions and required syntax for the specific field.
-The following options appear within **Test and Distribute**.
-
-* **Install** – Use this to test locally on your client/computer only.
-* **Download** – Use this to download the App as a zip file for sharing or manual distribution and submission, which is used for GCC tenants.
-* **Publish** – This button is unused for GCC tenants.
-
-[[/images/gcc_app_studio.PNG|Test and Distribute]]
-
-3. Click the **Download** button. This will download a zip file to your default download location.
-4. Proceed to **Step 8b**.
-
-## Step 8: Manage and pin the App to your Team’s environment (See 8b for Government Community Cloud (GCC) tenants)
-
-### 8a (For Commercial tenants) Management and distribution of the created Teams App is managed within the **Teams Admin Center** 
 1. Browse to [https://admin.teams.microsoft.com](https://admin.teams.microsoft.com)
 2. Navigate to **Teams Apps** from the left navigation bar
 3. Click on **Manage Apps**
@@ -196,39 +177,3 @@ The following options appear within **Test and Distribute**.
 15. **Notes**
     * You may need to wait a couple of days for the changes made to propagate through the Office 365 and Teams service. 
     * If you try to use the App immediately, some tabs of the app will not work as expected via the web client and/or desktop client
-
-### 8b (For Government Community Cloud (GCC) tenants) - Management and distribution of the created Teams App is managed within the **Teams Admin Center and Teams client (web or desktop client)**
-
-1. In the Teams client, go into the **Apps** section, located at the bottom of the left rail. Select **Upload a custom app**. You will be presented with a menu selection of uploading for the tenant or for yourself. Choose the tenant location.
-
-   * Note: If you **do not** see the tenant as a location for the upload, make sure that you are logged in with an account which is both licensed for Teams and has Teams Administrator permissions.
-
-[[/images/gcc_manage_apps.PNG|Manage apps]]
-
-2. Now that the app is uploaded to the tenant, we need to go to the Teams Administration area to grant permissions to the app.
-
-   Browse to: [https://admin.teams.microsoft.com](https://admin.teams.microsoft.com)
-
-3. Navigate to the **Teams Apps** menu on the left and click **Permission policies**
-4. Click Global **(Org-wide default)** or the policy that applies to your users
-
-[[/images/gcc_app_permissions.PNG|App permission policies]]
-
-5. Modify the **Custom apps** policy setting per your desired configuration. Reference [Manage app permission policies in Microsoft Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-app-permission-policies#:~:text=Create%20a%20custom%20app%20permission%20policy%201%20In,apps%20and%20allow%20all%20others%20More%20items) for additional guidance.
-
-[[/images/gcc_custom_apps.PNG|Custom apps policies]]
-
-6. Click **Save**
-7. Navigate back to the **Teams Apps** menu on the left and click **Setup policies**
-8. Click **Global (Org-wide default)** or the policy that applies to your users
-
-[[/images/gcc_app_setup_policies.PNG|App setup policies]]
-
-9. Within the **Pinned apps** section, click **Add apps**, select the **Adoption App** and move it your desired location on the Teams app navigation bar.
-10. Click **Save**
-
-[[/images/gcc_pinned_apps.PNG|Pinned apps policy]]
-
-11. **Notes**
-    * You may need to wait a couple of days for the changes made to propagate through the Office 365 and Teams service.
-    * If you try to use the app immediately, some tabs of the app will not work as expected via the web client and/or desktop client
