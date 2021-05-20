@@ -40,7 +40,7 @@ If you have an existing training schedule in Excel, you can copy and paste that 
 
 
 ## Step 3: Create Feedback Form with MS Forms
-1. If desired, create your own end user feedback form with [Microsoft Forms](https://support.microsoft.com/en-us/office/create-a-form-with-microsoft-forms-4ffb64cc-7d5d-402f-b82e-b1d49418fd9d?ui=en-us&rs=en-us&ad=us#:~:text=Create%20a%20form%20with%20Microsoft%20Forms%201%20In,a%20name%20for%20your%20form.%20...%20See%20More.). Feel free to duplicate this [Teams Survey Form template](https://forms.office.com/Pages/ShareFormPage.aspx?id=e_CKB6HlaUKLPKptSQpQzjX5Uzx1kmpIkjQSpssB4_tUMUYzODlRNTVHN0VURkhXRFdWUjhPTDA1QS4u&sharetoken=KsbWTMOxHxdGZh8rZE2c) that may have seen in our Adoption Hub demonstration.
+1. If desired, create your own end user feedback form with Microsoft Forms. Feel free to duplicate this [Teams Survey Form template](https://forms.office.com/Pages/ShareFormPage.aspx?id=e_CKB6HlaUKLPKptSQpQzjX5Uzx1kmpIkjQSpssB4_tUMUYzODlRNTVHN0VURkhXRFdWUjhPTDA1QS4u&sharetoken=KsbWTMOxHxdGZh8rZE2c) that may have seen in our Adoption Hub demonstration.
 2. When setting the Share permissions on your Form, select: **Anyone can respond**
 3. We will show you how to publish the Form within the Adoption Hub as its own tab next in our next step.
 
