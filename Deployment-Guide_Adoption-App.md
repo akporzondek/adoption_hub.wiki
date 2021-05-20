@@ -13,19 +13,26 @@ To begin, you will need:
 1. [Microsoft 365 Learning Pathways](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions) is a customizable, on-demand learning solution designed to increase usage and adoption of Microsoft 365 services in your organization. It makes an excellent addition to the **Adoption App** given the broad range of learning topics it covers. 
 2. Ensure set up is already completed within your tenant
 3. or Provision M365 Learning Pathways into your tenant using one of the [available setup options](https://docs.microsoft.com/en-us/office365/customlearning/custom_setupoptions)
-## Step 2: Create SharePoint Online List for publishing of the Customer Success Training sessions
-For customers leveraging the Microsoft Retail Store teams to deliver instructor led training to their end users (CSTs), this List can be integrated into the AdoptionApp for publishing and registration of the training sessions. 
-1. This [SharePoint Online List](https://support.microsoft.com/en-us/office/create-a-list-0d397414-d95f-41eb-addd-5e6eff41b083#:~:text=Create%20a%20list.%201%20From%20the%20Lists%20app,list%20based%20on%20an%20Excel%20spreadsheet.%20More%20items) used to publish the Instructor Led Training Sessions provided by the Microsoft Training Team, complete with course information (Title, Date, Time) and registration links. 
-2. If leveraging Learning Pathways, create the List in the that existing site. Otherwise, create the List within an existing site that all of your users have permissions to. 
-3. Required Columns
 
-[[/images/required_columns_2.PNG|Required columns]]
+## Step 2: Create a SharePoint Online List for publishing of your own planned instructor led training sessions. 
 
-4. Populate list with content schedule from MS Retail store
-   * Option 1 – Manual - Review the information provided by store and enter into the list
-   * Option 2 – [Automated via an available Power Automate with setup instructions](https://github.com/akporzondek/adoption_hub/tree/main/optional_addons/cst_integration) 
+1. First decide where you would like to host your SharePoint Online list. If you have deployed Learning Pathways, consider creating the List in the that existing site. Otherwise, create the List within another existing SharePoint Online site that all of your users have permissions to. 
+
+2. [Follow these instructions to create a SharePoint Online List](https://support.microsoft.com/en-us/office/create-a-list-0d397414-d95f-41eb-addd-5e6eff41b083#:~:text=Create%20a%20list.%201%20From%20the%20Lists%20app,list%20based%20on%20an%20Excel%20spreadsheet.%20More%20items)  
+3. Here are the recommended columns for your List
+   * **Title** (Type - Single line of text)
+   * **Date** (Type - Date and Time)
+   * **Time** (Single line of text)
+   * **Register** (Hyperlink or Picture)
+
+**Note** - For organizations leveraging the Customer Success Training teams to deliver instructor led training to their end users (CSTs), this List can be integrated into the AdoptionApp for publishing and registration of the training sessions. 
+
+If you have an existing training schedule in Excel, you can copy and paste that into your SharePoint Online list.    
+   * Copy/Paste from Excel to SharePoint Online - A SharePoint Online list can be edited in Grid View and as long as you have at least one item in the list, you can add a new item, select all four columns and then paste in your schedule from Excel.
+
 ## Step 3: Create Feedback Form with MS Forms
-1. If desired, create your end user feedback for with [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes) helps get feedback effortlessly with surveys, polls, and quizzes. The form can then be published within the App as its own tab.
+1. If desired, create your end user feedback form with [Microsoft Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes). The form can then be published within the App as its own tab later in Step 4.
+
 ## Step 4: Import and customize the Teams App
 1. Launch App Studio from within Teams
 
