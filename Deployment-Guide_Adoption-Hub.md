@@ -213,7 +213,7 @@ Regarding the handoff to a live Champion, give that aspect some thought as you w
 
 1. Erik's **Sway** will tell you more about Timon and the included **Deployment Guide** will step you through how to deploy Timon into your environment. Once you have completed those steps, come back here to **Step 9b**  _and add Timon to your now transformed Adoption Hub app!!!_
 
-### [Timon Deployment Guide](https://aka.ms/Timon) ###
+### [Timon Deployment Guide](https://aka.ms/TimonGH) ###
 
 [[/images/timon_2.PNG|Say Hi to Timon]]
 
