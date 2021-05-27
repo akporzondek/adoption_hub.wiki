@@ -229,7 +229,7 @@ Regarding the handoff to a live Champion, give that aspect some thought as you w
 
 ### 9b - Add your existing Bot or Timon to your Adoption Hub
 
-**Note** - Be sure to reference [this section](https://github.com/akporzondek/adoption_hub/wiki/Deployment-Guide_Adoption-Hub/_edit#step-8-manage-and-pin-the-app-to-your-teams-environment) for information on the options you have for Pinning a Bot like Timon and determining who should have access to the Bot, i.e. only internal employees or Tenant guests as well.
+**Note** - Be sure to reference [Section 8](https://github.com/akporzondek/adoption_hub/wiki/Deployment-Guide_Adoption-Hub#step-8-manage-and-pin-the-app-to-your-teams-environment) for information on the options you have for Pinning a Bot like Timon and determining who should have access to the Bot, i.e. only internal employees or Tenant guests as well.
 
 1. If you have an existing Bot already created or if you have juts finished with the installation of Timon, then you may be familiar with the **Bot Framework ID** that is associated with the Bot. That is the one piece of information you will need to add the Bot to your Adoption Hub. Below is an example of where to locate the **Bot ID** from within the manifest file. The manifest file can be opened with Notepad, so that you locate the needed **Bot ID**.
 
