@@ -6,7 +6,6 @@ To begin, you will need:
 * Individual(s) responsible for Azure Active Directory administration - [Azure Active Directory Admin](https://portal.azure.com/) (portal.azure.com)
 * Individual(s) responsible for Microsoft Teams administration - [MS Teams Admin](https://admin.teams.microsoft.com/) (admin.teams.microsoft.com)
 * Access to [App Studio](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview), a Microsoft App for creating Teams Apps within Teams
-* Access to [Power Virtual Agents in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), a Microsoft App for creating Bots in Teams 
 * [AdoptionApp.zip (1.5.1)](https://github.com/akporzondek/adoption_hub/raw/main/AdoptionApp%20(1.5.1).zip) - Included here in the root area of the GitHub repository
 
 ## Step 1: Deploy M365 Learning Pathways (Optional)
