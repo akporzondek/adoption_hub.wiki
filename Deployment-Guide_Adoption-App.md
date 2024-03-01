@@ -36,7 +36,7 @@ If you have an existing training schedule in Excel, you can copy and paste that 
 
 
 ## Step 4: Import and customize the Teams App
-1. Launch App Studio from within Teams
+1. Launch Developer Portal from within Teams
 
 [[/images/app_studio.PNG|App Studio]]
 
