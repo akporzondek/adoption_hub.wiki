@@ -24,7 +24,7 @@ To begin, you will need:
    * **Time** (Single line of text)
    * **Register** (Hyperlink or Picture)
 
-**Note** - For organizations leveraging the Customer Success Training teams to deliver instructor led training to their end users (CSTs), this List can be integrated into the AdoptionApp for publishing and registration of the training sessions. 
+**Note** - For organizations leveraging their own in-house delivered training for their end users, this List can be integrated into the AdoptionApp for publishing and registration of the training sessions.
 
 If you have an existing training schedule in Excel, you can copy and paste that into your SharePoint Online list.    
    * Copy/Paste from Excel to SharePoint Online - A SharePoint Online list can be edited in Grid View and as long as you have at least one item in the list, you can add a new item, select all four columns and then paste in your schedule from Excel.
